@@ -1,0 +1,8 @@
+{
+  "name": "PDCP Duplication & Loss Simulator",
+  "description": "A professional document and simulation tool for 5G PDCP duplication and packet loss handling logic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
